@@ -1,1 +1,6 @@
 /listik.py
+__pycache__/
+*.pyc
+/.pytest_cache/
+/.idea/
+/.venv/
